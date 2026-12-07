@@ -1,5 +1,6 @@
 {
   imports = [
+    ./amd-gpu.nix
     ./steam.nix
     ./bootloader.nix
     ./users.nix
