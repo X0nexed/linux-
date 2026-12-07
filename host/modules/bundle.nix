@@ -7,7 +7,6 @@
     ./firefox.nix
     ./packages.nix
     ./audio.nix
-    ./nvidia.nix
     ./gc.nix
     ./plymouth.nix
     ./Sidra.nix
