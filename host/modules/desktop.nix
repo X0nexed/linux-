@@ -4,7 +4,7 @@
     enable = true;
     settings = {
       session.default = "niri";
-      user.default = "xonex";
+      user.default = "Rii";
       keyboard = {
         layout = "us,ua";
         options = "grp:win_space_toggle";
