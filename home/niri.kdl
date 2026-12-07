@@ -1,6 +1,6 @@
 input {
     keyboard {
-        xkb { layout "us,ua"; options "grp:win_space_toggle"; }
+        xkb { layout "us,ru"; options "grp:win_space_toggle"; }
     }
     touchpad { tap; natural-scroll; }
 }
